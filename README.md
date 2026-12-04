@@ -15,13 +15,24 @@
 
 > Não importa o problema, eu resolvo.
 
-Sou desenvolvedor de software em Fernandópolis, SP. Na **Ciplafe Móveis**, desenvolvo sistemas internos e automatizo rotinas da operação industrial. Gosto de entender primeiro como a equipe trabalha, onde as informações se perdem e quais etapas precisam continuar funcionando mesmo se uma integração ficar indisponível. Levo essas respostas para a modelagem, a implementação e os testes.
+```yaml
+base: Fernandópolis, SP
+atuação: Backend, sistemas internos e automação
+foco: Orquestração de agentes de IA
+```
+
+Na **Ciplafe Móveis**, desenvolvo sistemas internos e automatizo rotinas da operação industrial. Gosto de entender primeiro como a equipe trabalha, onde as informações se perdem e quais etapas precisam continuar funcionando mesmo se uma integração ficar indisponível. Levo essas respostas para a modelagem, a implementação e os testes.
 
 Antes, no **SESI**, desenvolvi sistemas educacionais em Python, automatizei tarefas administrativas e de servidores Linux e Windows e apoiei professores no uso de IA no ensino. Fora do trabalho, gosto de explorar visualização 3D e referências de mangá e gravura japonesa. É daí que vem o Inuyasha no topo do perfil.
 
 ## <img src="assets/perfil/marcas/agentes.png" width="26" height="26" alt=""> Como trabalho com agentes de IA
 
 Crio e orquestro **agentes de IA** com Codex e Claude Code e uso Cursor como IDE. Começo pela especificação e pelo critério de aceite. Depois, separo investigação, implementação e revisão em tarefas com escopo próprio. Integro as mudanças e confiro o resultado com testes que reproduzem as regras do sistema.
+
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/perfil/metodo/orquestracao-mobile.webp">
+  <img src="assets/perfil/metodo/orquestracao.webp" width="900" alt="Fluxo de orquestração. Defino escopo e critérios de aceite, delego investigação, implementação e revisão, e integro e testo a entrega. Se a validação aponta ajustes, volto à implementação.">
+</picture>
 
 Uso `AGENTS.md` e `CLAUDE.md` para registrar as convenções do repositório, os limites da mudança e os comandos de validação. Transformo procedimentos recorrentes em *skills* e uso MCP para conectar os agentes às ferramentas e fontes de dados da tarefa.
 
