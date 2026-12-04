@@ -5,8 +5,8 @@
 <p>
   <a href="https://viniciuslks7.github.io/"><img src="assets/perfil/navegacao/portfolio.png" height="34" alt="Abrir portfólio"></a>
   <a href="https://www.linkedin.com/in/vinicius-oliveira-72698a1ab/"><img src="assets/perfil/navegacao/linkedin.png" height="34" alt="Abrir LinkedIn"></a>
-  <a href="https://viniciuslks7.github.io/assets/cv/vinicius-oliveira-pt-br.pdf"><img src="assets/perfil/navegacao/cv-pt.png" height="34" alt="Baixar currículo em português"></a>
-  <a href="https://viniciuslks7.github.io/assets/cv/vinicius-oliveira-en.pdf"><img src="assets/perfil/navegacao/cv-en.png" height="34" alt="Download résumé in English"></a>
+  <a href="https://viniciuslks7.github.io/assets/cv/vinicius-oliveira-pt-br.pdf"><img src="assets/perfil/navegacao/curriculo-pt-br.png" height="34" alt="Currículo PT-BR"></a>
+  <a href="https://viniciuslks7.github.io/assets/cv/vinicius-oliveira-en.pdf"><img src="assets/perfil/navegacao/resume-en.png" height="34" alt="RESUME EN"></a>
 </p>
 
 ![Inuyasha em uma gravura de montanhas, pinheiros e sol vermelho](assets/inuyasha-banner.webp)
@@ -15,40 +15,25 @@
 
 > Não importa o problema, eu resolvo.
 
-Na **Ciplafe Móveis**, desenvolvo sistemas para a operação industrial. Trabalho com integrações, migração de bases e automação de rotinas do TOTVS Protheus. Na portaria, por exemplo, substituí os registros de papel e planilha por uma aplicação que reúne visitas, movimentações de frota e histórico de alterações. A equipe consegue continuar registrando os atendimentos mesmo quando o espelho de consulta no SQL Server está indisponível.
+Sou desenvolvedor de software em Fernandópolis, SP. Na **Ciplafe Móveis**, desenvolvo sistemas internos e automatizo rotinas da operação industrial. Gosto de entender primeiro como a equipe trabalha, onde as informações se perdem e quais etapas precisam continuar funcionando mesmo se uma integração ficar indisponível. Levo essas respostas para a modelagem, a implementação e os testes.
 
-Antes, no **SESI**, desenvolvi sistemas educacionais em Python, automatizei rotinas de servidor e apoiei professores no uso de IA no ensino. Fora do trabalho, exploro outras formas de contar histórias com código. O Santuário Retsu nasceu dessa vontade de combinar programação, um mundo fictício e referências japonesas.
+Antes, no **SESI**, desenvolvi sistemas educacionais em Python, automatizei tarefas administrativas e de servidores Linux e Windows e apoiei professores no uso de IA no ensino. Fora do trabalho, gosto de explorar visualização 3D e referências de mangá e gravura japonesa. É daí que vem o Inuyasha no topo do perfil.
 
 ## <img src="assets/perfil/marcas/agentes.png" width="26" height="26" alt=""> Como trabalho com agentes de IA
 
-Crio e orquestro **agentes de IA** com Codex e Claude Code e uso Cursor como IDE. Em uma tarefa maior, separo investigação, implementação e revisão. Cada agente recebe um escopo e um resultado esperado. Uso `AGENTS.md` e `CLAUDE.md` para registrar as convenções do repositório, os limites da mudança e os comandos de validação. Transformo procedimentos recorrentes em *skills* e conecto ferramentas e dados via MCP.
+Crio e orquestro **agentes de IA** com Codex e Claude Code e uso Cursor como IDE. Começo pela especificação e pelo critério de aceite. Depois, separo investigação, implementação e revisão em tarefas com escopo próprio. Integro as mudanças e confiro o resultado com testes que reproduzem as regras do sistema.
 
-Um caso da portaria mostra como isso funciona. Um veículo pode sair às **23h58** e voltar às **00h07**. A regra pede que o retorno feche o movimento iniciado no dia anterior e preserve o horário original da saída. Com *Spec-Driven Development*, essa regra vira o critério de aceite que orienta os agentes. Na revisão, confiro se o sistema mantém uma única viagem com as duas datas.
+Uso `AGENTS.md` e `CLAUDE.md` para registrar as convenções do repositório, os limites da mudança e os comandos de validação. Transformo procedimentos recorrentes em *skills* e uso MCP para conectar os agentes às ferramentas e fontes de dados da tarefa.
 
-[Explorar o exemplo de orquestração e executar o teste no navegador](https://viniciuslks7.github.io/#como-trabalho-com-ia)
+Um caso da portaria mostra o papel do *Spec-Driven Development*. Se um veículo sai às **23h58** e volta às **00h07**, o teste precisa mostrar que o sistema fecha a viagem iniciada no dia anterior e preserva o horário de saída. Defino esse comportamento antes de delegar a implementação e uso o mesmo cenário na revisão.
 
-## <img src="assets/perfil/marcas/projetos.png" width="26" height="26" alt=""> Projetos em destaque
+## <img src="assets/perfil/marcas/projetos.png" width="26" height="26" alt=""> Engenharia no dia a dia
 
-<p align="center">
-  <a href="https://viniciuslks7.github.io/#keel-demo"><img src="assets/perfil/destaques/keel.webp" width="335" alt="Keel. Abrir demo de transferência"></a>
-  <a href="https://github.com/viniciuslks7/MediaForge"><img src="assets/perfil/destaques/mediaforge.webp" width="335" alt="MediaForge. Explorar o pipeline de imagens e OCR"></a>
-</p>
+**Backend e dados.** Desenvolvo APIs e modelo dados em PostgreSQL, SQLite e SQL Server. Quando o trabalho pode rodar em segundo plano, uso RabbitMQ para distribuir tarefas entre workers. Uso Redis para cache de consultas com expiração e retorno ao banco de origem, além de limitar requisições em APIs.
 
-**Keel** nasceu de uma pergunta simples. O que acontece se uma transferência for confirmada e o cliente reenviar a requisição? Modelei a carteira em TypeScript e PostgreSQL com lançamentos em partidas dobradas. A chave de idempotência permite repetir o envio sem duplicar o lançamento, e a documentação explica a ordem dos bloqueios no banco para lidar com transferências concorrentes. [Demo](https://viniciuslks7.github.io/#keel-demo) · [Decisão de arquitetura](https://github.com/viniciuslks7/Keel/blob/main/docs/adr/0004-idempotency-and-locking.md)
+**ERP e operação.** Trabalho com TOTVS Protheus, ADVPL e TLPP. Mantenho rotinas, faço migrações de bases e atualizo dados entre ambientes. Em ferramentas de atualização, vinculo cada execução ao ambiente, ao pacote e ao operador para que a equipe consiga retomar o trabalho e investigar falhas pelo histórico.
 
-**MediaForge** separa o recebimento de arquivos do processamento de imagens e documentos. Desenhei o fluxo com RabbitMQ e workers em Go e Python para redimensionar imagens, gerar miniaturas e extrair texto por OCR. Cada tarefa pode ser acompanhada separadamente, e o Redis limita o volume de requisições por cliente na API. [Código e arquitetura](https://github.com/viniciuslks7/MediaForge)
-
-### Dados, visualização e experiências interativas
-
-<p align="center">
-  <a href="https://github.com/viniciuslks7/Analytics-Dashboard"><img src="assets/perfil/demos/analytics.webp" width="205" alt="Analytics Dashboard. Ver o código do painel"></a>
-  <a href="https://viniciuslks7.github.io/santuario-retsu/"><img src="assets/perfil/demos/retsu.webp" width="205" alt="Santuário Retsu. Explorar a expedição 3D"></a>
-  <a href="https://viniciuslks7.github.io/auxilium-demo/"><img src="assets/perfil/demos/auxilium.webp" width="205" alt="Auxilium. Explorar a jornada de doação"></a>
-</p>
-
-- **[Analytics Dashboard](https://github.com/viniciuslks7/Analytics-Dashboard)** reúne indicadores de entrega. O gráfico compara tempos por bairro e pondera a média pelo número de pedidos. Uso Redis para guardar resultados de consultas repetidas, com expiração e retorno ao PostgreSQL quando o cache estiver indisponível.
-- **[Santuário Retsu](https://viniciuslks7.github.io/santuario-retsu/)** é uma expedição 3D feita com Three.js e React Three Fiber. O visitante atravessa o deserto, descobre as histórias do clã e conhece suas lâminas. É onde exploro direção visual e narrativa interativa.
-- **[Auxilium](https://viniciuslks7.github.io/auxilium-demo/)** nasceu como um projeto de equipe para aproximar doadores e pessoas que precisam de ajuda. Trabalhei na arquitetura e na modelagem do protótipo, e a demo mostra a jornada de doação com dados fictícios.
+**Infraestrutura e automação.** Automatizo tarefas de servidor e manutenção de estações. Na Ciplafe, desenvolvi uma central para atualizar Claude, Node.js e Python pela rede interna. A equipe também usa o painel para conferir se o Claude e as conexões MCP estão funcionando em cada estação.
 
 ## <img src="assets/perfil/marcas/stack.png" width="26" height="26" alt=""> Ferramentas e tecnologias
 
