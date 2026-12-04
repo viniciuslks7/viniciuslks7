@@ -30,11 +30,13 @@ Antes, no **SESI**, desenvolvi sistemas educacionais em Python, automatizei tare
 Crio e orquestro **agentes de IA** com Codex e Claude Code e uso Cursor como IDE. Começo pela especificação e pelo critério de aceite. Depois, separo investigação, implementação e revisão em tarefas com escopo próprio. Integro as mudanças e confiro o resultado com testes que reproduzem as regras do sistema.
 
 <picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="assets/perfil/metodo/orquestracao-mobile.webp">
+  <source media="(max-width: 940px) and (prefers-reduced-motion: reduce)" srcset="assets/perfil/metodo/orquestracao-mobile.webp">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/perfil/metodo/orquestracao.webp">
-  <source media="(max-width: 640px)" srcset="assets/perfil/metodo/orquestracao-mobile-animada.webp">
-  <img src="assets/perfil/metodo/orquestracao-animada.webp" width="900" alt="Fluxo de orquestração. Defino escopo e critérios de aceite, delego investigação, implementação e revisão, e integro e testo a entrega. Se a validação aponta ajustes, volto à implementação.">
+  <source media="(max-width: 940px)" srcset="assets/perfil/metodo/orquestracao-mobile-fluxo.webp">
+  <img src="assets/perfil/metodo/orquestracao-fluxo.webp" width="900" alt="Fluxo de orquestração. Defino escopo e critérios de aceite, delego investigação, implementação e revisão, e integro e testo a entrega. Se a validação aponta ajustes, volto à implementação.">
 </picture>
+
+[Ver animação em tamanho maior](https://raw.githubusercontent.com/viniciuslks7/viniciuslks7/main/assets/perfil/metodo/orquestracao-fluxo.webp)
 
 Uso `AGENTS.md` e `CLAUDE.md` para registrar as convenções do repositório, os limites da mudança e os comandos de validação. Transformo procedimentos recorrentes em *skills* e uso MCP para conectar os agentes às ferramentas e fontes de dados da tarefa.
 
