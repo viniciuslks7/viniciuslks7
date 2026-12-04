@@ -17,7 +17,7 @@
 
 ```yaml
 base: Fernandópolis, SP
-atuação: Backend, sistemas internos e automação
+atuação: Software Engineer
 foco: Orquestração de agentes de IA
 ```
 
